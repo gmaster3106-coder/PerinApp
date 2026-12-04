@@ -1,0 +1,1 @@
+var e=`perin:vocab-changed`;function t(t){try{localStorage.setItem(`perin_vocab`,JSON.stringify(t))}catch{return!1}try{window.dispatchEvent(new Event(e))}catch{}return!0}export{t as n,e as t};
