@@ -1,5 +1,5 @@
 // public/sw.js — Perin Service Worker v3
-const CACHE_VERSION = 'perin-1796479990';
+const CACHE_VERSION = 'perin-1796483578';
 const CACHE_NAME = CACHE_VERSION;
 
 const PRECACHE_URLS = [
