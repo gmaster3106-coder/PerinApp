@@ -1,0 +1,1 @@
+import{i as e,t}from"./react-BQ7o4F5D.js";import{Gn as n}from"./index-DbHy3sen.js";var r=e(t(),1);function i(){let e=n();return(0,r.useEffect)(()=>{e(`/srs`,{replace:!0})},[]),null}export{i as default};
