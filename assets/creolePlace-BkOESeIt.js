@@ -1,1 +1,0 @@
-function e(e){return/lucia|lucian|lisi/i.test(String(e||``))}function t(t){return e(t)?`Saint Lucia`:`Haiti`}function n(e){return/^ht-/i.test(String(e||``))}function r(t){return e(t)?`Saint Lucian Kwéyòl`:`Haitian Creole`}export{e as i,r as n,n as r,t};
