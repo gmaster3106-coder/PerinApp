@@ -1,0 +1,1 @@
+var e={},t=new Map;async function n(n){let r=function(e){return String(e||``).toLowerCase().normalize(`NFD`).replace(/[\u0300-\u036f]/g,``).replace(/[^a-z]+/g,`-`).replace(/^-|-$/g,``)}(n),i=e[r];return i?(t.has(r)||t.set(r,i().then(e=>e.default||null).catch(()=>null)),t.get(r)):null}export{n as t};
