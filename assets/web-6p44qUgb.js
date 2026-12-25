@@ -1,0 +1,1 @@
+import{Tr as e}from"./index-xpeM80kw.js";var t=class extends e{async requestReview(){throw this.unimplemented(`Not implemented on web.`)}};export{t as InAppReviewWeb};
