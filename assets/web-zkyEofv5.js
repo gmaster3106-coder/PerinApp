@@ -1,1 +1,0 @@
-import{Cr as e}from"./index-zA58EDTA.js";var t=class extends e{async show(e){}async hide(e){}};export{t as SplashScreenWeb};
