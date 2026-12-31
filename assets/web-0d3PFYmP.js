@@ -1,1 +1,0 @@
-import{jr as e}from"./index-BFWa-2CX.js";var t=class extends e{async show(e){}async hide(e){}};export{t as SplashScreenWeb};
